@@ -2,9 +2,9 @@
 
 # Awesome AI Repos
 
-> 15,000+ AI and agent repos, auto-distilled from what's actually being shared on X — ranked, classified, and worth your stars.
+> 15,100+ AI and agent repos, auto-distilled from what's actually being shared on X — ranked, classified, and worth your stars.
 
-[![repos](https://img.shields.io/badge/repos-15065-blue)](https://gh-ai.leap-forward.ca/) ![stars tracked](https://img.shields.io/badge/stars%20tracked-75%2C200%2C162-yellow) ![domains](https://img.shields.io/badge/domains-19-green) [![live site](https://img.shields.io/badge/live%20site-explore-ff4088)](https://gh-ai.leap-forward.ca/)
+[![repos](https://img.shields.io/badge/repos-15185-blue)](https://gh-ai.leap-forward.ca/) ![stars tracked](https://img.shields.io/badge/stars%20tracked-75%2C509%2C371-yellow) ![domains](https://img.shields.io/badge/domains-19-green) [![live site](https://img.shields.io/badge/live%20site-explore-ff4088)](https://gh-ai.leap-forward.ca/)
 
 The frontier moves daily, and the best new AI tooling rarely lands on a press release — it drops in a tweet. This catalog watches X for the repos developers are genuinely shipping and sharing, then filters to the ones with traction (10+ stars) and sorts the signal from the hype.
 
@@ -18,60 +18,60 @@ Bookmark it. The frontier won't wait, and neither does this list.
 
 | Metric | Count |
 | --- | --- |
-| Repositories | 15,065 |
-| Stars tracked | 75,200,162 |
+| Repositories | 15,185 |
+| Stars tracked | 75,509,371 |
 | Domains | 19 |
 | Types | 16 |
 | Languages | 95 |
 
 ## Browse by Domain
 
-- 🎬 [Video](domains/video.md) <kbd>845</kbd> — Generate cinematic clips from a text prompt, retime footage, or capture motion with nothing but a webcam.
-- 🖼️ [Image](domains/image.md) <kbd>582</kbd> — From a blank canvas to a billion pixels of detail, these tools paint, repair, and reimagine.
-- 🎧 [Audio](domains/audio.md) <kbd>436</kbd> — Clone a voice from a few seconds, score a track from a hum, or pull vocals clean out of a finished mix.
-- 📝 [Text](domains/text.md) <kbd>835</kbd> — The beating heart of the AI boom: the models that reason, the retrieval that grounds them, and the tooling that ships them to production.
-- 💻 [Code](domains/code.md) <kbd>4219</kbd> — This is where AI stops suggesting and starts shipping.
-- 🌐 [Browser](domains/browser.md) <kbd>266</kbd> — The browser is the new API surface, and these repos teach machines to drive it.
-- 🤖 [Robotics](domains/robotics.md) <kbd>529</kbd> — AI is escaping the screen and grabbing things in the real world.
-- 🧊 [3D](domains/3d.md) <kbd>685</kbd> — Text in, geometry out.
-- 🗂️ [Data](domains/data.md) <kbd>316</kbd> — Models are only as good as what you feed them, and this is where the feedstock gets made.
+- 🎬 [Video](domains/video.md) <kbd>855</kbd> — Generate cinematic clips from a text prompt, retime footage, or capture motion with nothing but a webcam.
+- 🖼️ [Image](domains/image.md) <kbd>586</kbd> — From a blank canvas to a billion pixels of detail, these tools paint, repair, and reimagine.
+- 🎧 [Audio](domains/audio.md) <kbd>442</kbd> — Clone a voice from a few seconds, score a track from a hum, or pull vocals clean out of a finished mix.
+- 📝 [Text](domains/text.md) <kbd>836</kbd> — The beating heart of the AI boom: the models that reason, the retrieval that grounds them, and the tooling that ships them to production.
+- 💻 [Code](domains/code.md) <kbd>4257</kbd> — This is where AI stops suggesting and starts shipping.
+- 🌐 [Browser](domains/browser.md) <kbd>267</kbd> — The browser is the new API surface, and these repos teach machines to drive it.
+- 🤖 [Robotics](domains/robotics.md) <kbd>532</kbd> — AI is escaping the screen and grabbing things in the real world.
+- 🧊 [3D](domains/3d.md) <kbd>694</kbd> — Text in, geometry out.
+- 🗂️ [Data](domains/data.md) <kbd>323</kbd> — Models are only as good as what you feed them, and this is where the feedstock gets made.
 - 🏋️ [Training](domains/training.md) <kbd>375</kbd> — This is where raw weights become something brilliant.
-- 🧠 [Models](domains/models.md) <kbd>575</kbd> — The crown jewels: open weights you can download, run, and build on today.
-- ⚙️ [Infrastructure](domains/infrastructure.md) <kbd>974</kbd> — The unglamorous layer that decides whether your AI ships or stalls.
-- 👁️ [Multimodal](domains/multimodal.md) <kbd>511</kbd> — Where models stop reading and start seeing, hearing, and reasoning across pixels, text, and video at once.
+- 🧠 [Models](domains/models.md) <kbd>584</kbd> — The crown jewels: open weights you can download, run, and build on today.
+- ⚙️ [Infrastructure](domains/infrastructure.md) <kbd>982</kbd> — The unglamorous layer that decides whether your AI ships or stalls.
+- 👁️ [Multimodal](domains/multimodal.md) <kbd>523</kbd> — Where models stop reading and start seeing, hearing, and reasoning across pixels, text, and video at once.
 - 🛡️ [Security](domains/security.md) <kbd>673</kbd> — AI is now both the weapon and the shield, and this is where that arms race plays out in code.
-- ⚡ [Productivity](domains/productivity.md) <kbd>1273</kbd> — The everyday-tool layer where AI quietly hands you back hours.
+- ⚡ [Productivity](domains/productivity.md) <kbd>1281</kbd> — The everyday-tool layer where AI quietly hands you back hours.
 - 💸 [Finance](domains/finance.md) <kbd>290</kbd> — Where AI meets money on the line.
-- 🔬 [Science](domains/science.md) <kbd>299</kbd> — AI is rewriting the pace of discovery — folding proteins in hours, simulating particles, and proving theorems.
+- 🔬 [Science](domains/science.md) <kbd>302</kbd> — AI is rewriting the pace of discovery — folding proteins in hours, simulating particles, and proving theorems.
 - 🎮 [Gaming](domains/gaming.md) <kbd>219</kbd> — Games are AI's favorite proving ground — and now the agents that learned to play are building the worlds too.
 - 🧩 [Other](domains/other.md) <kbd>270</kbd> — The wildcards — sharp, useful AI repos that defy tidy categories.
 
 ## Browse by Subdomain
 
 - **Video**
-  - [Editor](domains/video.md#editor) <kbd>152</kbd> — AI-driven cutting, trimming, and timeline magic that turns raw footage into a finished edit
-  - [Generation](domains/video.md#generation) <kbd>437</kbd> — Text-to-video and image-to-video models that conjure full clips from a single prompt
+  - [Editor](domains/video.md#editor) <kbd>154</kbd> — AI-driven cutting, trimming, and timeline magic that turns raw footage into a finished edit
+  - [Generation](domains/video.md#generation) <kbd>443</kbd> — Text-to-video and image-to-video models that conjure full clips from a single prompt
   - [Motion Capture](domains/video.md#motion-capture) <kbd>22</kbd> — Turn ordinary video into rigged 3D motion, no suit or studio required
   - [Streaming](domains/video.md#streaming) <kbd>28</kbd> — Real-time inference for live video: filters, overlays, and analysis at broadcast speed
-  - [Analysis](domains/video.md#analysis) <kbd>77</kbd> — Detect, track, and caption everything happening across thousands of frames
-  - [VFX](domains/video.md#vfx) <kbd>42</kbd> — Rotoscoping, compositing, and effects that used to take a render farm and a week
+  - [Analysis](domains/video.md#analysis) <kbd>78</kbd> — Detect, track, and caption everything happening across thousands of frames
+  - [VFX](domains/video.md#vfx) <kbd>43</kbd> — Rotoscoping, compositing, and effects that used to take a render farm and a week
   - [Avatar/Talking Head](domains/video.md#avatartalking-head) <kbd>45</kbd> — Lip-synced, photoreal presenters driven by audio or a single portrait
   - [Other](domains/video.md#other) <kbd>42</kbd> — Frame interpolation, super-resolution, and the clever odd tools that quietly upgrade any pipeline
 - **Image**
   - [Generation](domains/image.md#generation) <kbd>204</kbd> — Prompt-to-picture models that render photoreal, painterly, or impossible images in seconds
-  - [Editing](domains/image.md#editing) <kbd>88</kbd> — Inpaint, outpaint, and instruction-edit pixels with a sentence instead of a brush
-  - [Restoration](domains/image.md#restoration) <kbd>19</kbd> — Denoise, deblur, and revive old or damaged photos to crisp clarity
-  - [Segmentation](domains/image.md#segmentation) <kbd>33</kbd> — Pixel-perfect masks and cutouts that isolate any object on command
+  - [Editing](domains/image.md#editing) <kbd>89</kbd> — Inpaint, outpaint, and instruction-edit pixels with a sentence instead of a brush
+  - [Restoration](domains/image.md#restoration) <kbd>20</kbd> — Denoise, deblur, and revive old or damaged photos to crisp clarity
+  - [Segmentation](domains/image.md#segmentation) <kbd>34</kbd> — Pixel-perfect masks and cutouts that isolate any object on command
   - [Style Transfer](domains/image.md#style-transfer) <kbd>11</kbd> — Repaint any photo in the look of any artist, era, or aesthetic
-  - [Diffusion Tools](domains/image.md#diffusion-tools) <kbd>128</kbd> — ControlNets, LoRAs, samplers, and the toolkit that tames diffusion models
+  - [Diffusion Tools](domains/image.md#diffusion-tools) <kbd>129</kbd> — ControlNets, LoRAs, samplers, and the toolkit that tames diffusion models
   - [Other](domains/image.md#other) <kbd>99</kbd> — Captioners, upscalers, and dataset wranglers worth keeping in your back pocket
 - **Audio**
-  - [Speech](domains/audio.md#speech) <kbd>201</kbd> — Natural text-to-speech and speech synthesis that sound human, not robotic
-  - [Music](domains/audio.md#music) <kbd>60</kbd> — Generate melodies, beats, and full arrangements from text or a few seed notes
+  - [Speech](domains/audio.md#speech) <kbd>204</kbd> — Natural text-to-speech and speech synthesis that sound human, not robotic
+  - [Music](domains/audio.md#music) <kbd>61</kbd> — Generate melodies, beats, and full arrangements from text or a few seed notes
   - [Voice Cloning](domains/audio.md#voice-cloning) <kbd>39</kbd> — Capture a voice from seconds of audio and make it say anything
   - [Source Separation](domains/audio.md#source-separation) <kbd>10</kbd> — Split any mix into clean vocal, drum, and instrument stems
   - [Effects](domains/audio.md#effects) <kbd>13</kbd> — Neural reverb, denoising, and mastering that polish audio in real time
-  - [Transcription](domains/audio.md#transcription) <kbd>87</kbd> — Fast, accurate speech-to-text with diarization across dozens of languages
+  - [Transcription](domains/audio.md#transcription) <kbd>89</kbd> — Fast, accurate speech-to-text with diarization across dozens of languages
   - [Other](domains/audio.md#other) <kbd>26</kbd> — Sound event detection, audio fingerprinting, and niche tools the pros reach for
 - **Text**
   - [LLM Core](domains/text.md#llm-core) <kbd>197</kbd> — Foundation models, training frameworks, and inference engines that power everything else
@@ -81,48 +81,48 @@ Bookmark it. The frontier won't wait, and neither does this list.
   - [Search](domains/text.md#search) <kbd>55</kbd> — Semantic and hybrid search that understands intent, not just keywords
   - [Embeddings](domains/text.md#embeddings) <kbd>9</kbd> — Vector models and stores that turn meaning into math for retrieval and clustering
   - [NLP Tools](domains/text.md#nlp-tools) <kbd>121</kbd> — Tokenizers, NER, parsing, and the classic building blocks of language pipelines
-  - [Prompt Engineering](domains/text.md#prompt-engineering) <kbd>130</kbd> — Frameworks for crafting, testing, and optimizing prompts that actually behave
+  - [Prompt Engineering](domains/text.md#prompt-engineering) <kbd>131</kbd> — Frameworks for crafting, testing, and optimizing prompts that actually behave
   - [Other](domains/text.md#other) <kbd>80</kbd> — Evals, guardrails, and experimental text tooling worth a closer look
 - **Code**
-  - [Generation](domains/code.md#generation) <kbd>312</kbd> — Turn a prompt into working functions, files, and whole apps in one shot
+  - [Generation](domains/code.md#generation) <kbd>315</kbd> — Turn a prompt into working functions, files, and whole apps in one shot
   - [Review](domains/code.md#review) <kbd>116</kbd> — AI reviewers that catch bugs, smells, and security holes before a human ever opens the diff
   - [Completion](domains/code.md#completion) <kbd>9</kbd> — Next-token autocomplete that reads your whole repo and finishes the thought as you type
   - [Refactoring](domains/code.md#refactoring) <kbd>19</kbd> — Untangle legacy spaghetti, modernize APIs, and migrate codebases without breaking the build
-  - [IDE Plugin](domains/code.md#ide-plugin) <kbd>169</kbd> — Drop the model straight into VS Code, JetBrains, and Vim where you already live
-  - [CLI Coding Agent](domains/code.md#cli-coding-agent) <kbd>494</kbd> — Terminal-native agents that plan, edit files, run tests, and ship from the command line
-  - [Coding Agent Framework](domains/code.md#coding-agent-framework) <kbd>1732</kbd> — Build your own autonomous dev with tool use, memory, and multi-step planning baked in
-  - [Documentation](domains/code.md#documentation) <kbd>83</kbd> — Generate docstrings, READMEs, and API references that actually stay in sync with the code
-  - [Testing](domains/code.md#testing) <kbd>132</kbd> — Auto-write unit tests, fuzz edge cases, and chase down coverage gaps you'd never spot
+  - [IDE Plugin](domains/code.md#ide-plugin) <kbd>170</kbd> — Drop the model straight into VS Code, JetBrains, and Vim where you already live
+  - [CLI Coding Agent](domains/code.md#cli-coding-agent) <kbd>499</kbd> — Terminal-native agents that plan, edit files, run tests, and ship from the command line
+  - [Coding Agent Framework](domains/code.md#coding-agent-framework) <kbd>1740</kbd> — Build your own autonomous dev with tool use, memory, and multi-step planning baked in
+  - [Documentation](domains/code.md#documentation) <kbd>84</kbd> — Generate docstrings, READMEs, and API references that actually stay in sync with the code
+  - [Testing](domains/code.md#testing) <kbd>136</kbd> — Auto-write unit tests, fuzz edge cases, and chase down coverage gaps you'd never spot
   - [Debugging](domains/code.md#debugging) <kbd>37</kbd> — Paste the stack trace and let the model find the root cause and the fix
-  - [Other](domains/code.md#other) <kbd>1116</kbd> — Commit-message writers, code search, and dev-loop oddballs worth a star
+  - [Other](domains/code.md#other) <kbd>1132</kbd> — Commit-message writers, code search, and dev-loop oddballs worth a star
 - **Browser**
   - [Automation](domains/browser.md#automation) <kbd>53</kbd> — Script clicks, navigation, and form-filling that run unattended at scale
   - [Scraping](domains/browser.md#scraping) <kbd>27</kbd> — Pull structured data from messy pages with LLMs that survive layout changes
   - [Extension](domains/browser.md#extension) <kbd>39</kbd> — AI superpowers injected straight into Chrome and Firefox tabs
-  - [Web Agent](domains/browser.md#web-agent) <kbd>101</kbd> — Give it a goal, it figures out the clicks across multiple sites on its own
+  - [Web Agent](domains/browser.md#web-agent) <kbd>102</kbd> — Give it a goal, it figures out the clicks across multiple sites on its own
   - [Anti-detect](domains/browser.md#anti-detect) <kbd>12</kbd> — Stealth fingerprints and proxies that keep bots from getting flagged
   - [Other](domains/browser.md#other) <kbd>34</kbd> — Session recorders, captcha helpers, and headless browser glue
 - **Robotics**
   - [VLA Models](domains/robotics.md#vla-models) <kbd>99</kbd> — Vision-language-action models that map what a robot sees and hears straight to motor commands
   - [Simulation](domains/robotics.md#simulation) <kbd>94</kbd> — Train policies in fast physics sandboxes before risking real hardware
   - [Control](domains/robotics.md#control) <kbd>113</kbd> — Closed-loop policies that turn high-level intent into precise joint motion
-  - [Manipulation](domains/robotics.md#manipulation) <kbd>89</kbd> — Grasp, place, and assemble with dexterous hands and arms that learn from demos
+  - [Manipulation](domains/robotics.md#manipulation) <kbd>91</kbd> — Grasp, place, and assemble with dexterous hands and arms that learn from demos
   - [Locomotion](domains/robotics.md#locomotion) <kbd>44</kbd> — Teach legged and wheeled robots to walk, run, and recover on rough terrain
-  - [Other](domains/robotics.md#other) <kbd>90</kbd> — Teleop rigs, datasets, and hardware drivers that round out the stack
+  - [Other](domains/robotics.md#other) <kbd>91</kbd> — Teleop rigs, datasets, and hardware drivers that round out the stack
 - **3D**
   - [Mesh Generation](domains/3d.md#mesh-generation) <kbd>139</kbd> — Spin up textured, game-ready 3D models from a text prompt or single image
-  - [NeRF/Gaussian Splatting](domains/3d.md#nerfgaussian-splatting) <kbd>111</kbd> — Reconstruct photoreal scenes from a handful of photos and fly the camera anywhere
+  - [NeRF/Gaussian Splatting](domains/3d.md#nerfgaussian-splatting) <kbd>112</kbd> — Reconstruct photoreal scenes from a handful of photos and fly the camera anywhere
   - [Scene Understanding](domains/3d.md#scene-understanding) <kbd>106</kbd> — Segment, label, and reason about 3D space from point clouds and depth
-  - [Modeling Tools](domains/3d.md#modeling-tools) <kbd>131</kbd> — AI copilots wired into Blender and the rest of your 3D pipeline
-  - [Rendering](domains/3d.md#rendering) <kbd>108</kbd> — Neural and differentiable renderers that turn geometry into pixels fast
-  - [Other](domains/3d.md#other) <kbd>90</kbd> — Avatars, 4D motion, and point-cloud utilities worth a look
+  - [Modeling Tools](domains/3d.md#modeling-tools) <kbd>134</kbd> — AI copilots wired into Blender and the rest of your 3D pipeline
+  - [Rendering](domains/3d.md#rendering) <kbd>112</kbd> — Neural and differentiable renderers that turn geometry into pixels fast
+  - [Other](domains/3d.md#other) <kbd>91</kbd> — Avatars, 4D motion, and point-cloud utilities worth a look
 - **Data**
-  - [ETL/Pipelines](domains/data.md#etlpipelines) <kbd>78</kbd> — Move, transform, and orchestrate data at scale so your models never starve mid-train
+  - [ETL/Pipelines](domains/data.md#etlpipelines) <kbd>79</kbd> — Move, transform, and orchestrate data at scale so your models never starve mid-train
   - [Synthetic Data](domains/data.md#synthetic-data) <kbd>28</kbd> — Generate training data out of thin air when the real thing is scarce, private, or expensive
-  - [Annotation](domains/data.md#annotation) <kbd>13</kbd> — Label faster with human-in-the-loop tooling, active learning, and LLM-assisted tagging
-  - [Quality/Validation](domains/data.md#qualityvalidation) <kbd>21</kbd> — Catch leaks, dupes, and garbage rows before they poison your dataset
+  - [Annotation](domains/data.md#annotation) <kbd>14</kbd> — Label faster with human-in-the-loop tooling, active learning, and LLM-assisted tagging
+  - [Quality/Validation](domains/data.md#qualityvalidation) <kbd>22</kbd> — Catch leaks, dupes, and garbage rows before they poison your dataset
   - [Web Crawling](domains/data.md#web-crawling) <kbd>39</kbd> — Scrape, harvest, and clean the open web into structured, model-ready corpora
-  - [Other](domains/data.md#other) <kbd>137</kbd> — Dataset versioning, dedup, and the odds-and-ends that keep your data stack honest
+  - [Other](domains/data.md#other) <kbd>141</kbd> — Dataset versioning, dedup, and the odds-and-ends that keep your data stack honest
 - **Training**
   - [Fine-tuning](domains/training.md#fine-tuning) <kbd>62</kbd> — Adapt foundation models to your task with LoRA, PEFT, and full-parameter tuning
   - [RL/RLHF](domains/training.md#rlrlhf) <kbd>106</kbd> — Align models to human preferences with PPO, DPO, and reward modeling that actually converges
@@ -132,25 +132,25 @@ Bookmark it. The frontier won't wait, and neither does this list.
   - [Pretraining](domains/training.md#pretraining) <kbd>29</kbd> — Build foundation models from scratch with battle-tested training stacks
   - [Other](domains/training.md#other) <kbd>122</kbd> — Curriculum tricks, optimizers, and experimental training methods worth a look
 - **Models**
-  - [LLM Weights](domains/models.md#llm-weights) <kbd>207</kbd> — Open large language models you can grab, run, and fine-tune without an API bill
-  - [Vision Models](domains/models.md#vision-models) <kbd>69</kbd> — State-of-the-art image understanding, detection, and segmentation backbones
+  - [LLM Weights](domains/models.md#llm-weights) <kbd>210</kbd> — Open large language models you can grab, run, and fine-tune without an API bill
+  - [Vision Models](domains/models.md#vision-models) <kbd>71</kbd> — State-of-the-art image understanding, detection, and segmentation backbones
   - [Audio Models](domains/models.md#audio-models) <kbd>5</kbd> — Speech recognition, TTS, and music generation that sound shockingly real
   - [Multimodal Models](domains/models.md#multimodal-models) <kbd>37</kbd> — Models that see, read, and listen at once, fusing text, image, and audio
-  - [Specialized Models](domains/models.md#specialized-models) <kbd>174</kbd> — Domain experts for code, biology, math, and other narrow but mighty tasks
-  - [Other](domains/models.md#other) <kbd>83</kbd> — Niche checkpoints, merges, and experimental weights worth a download
+  - [Specialized Models](domains/models.md#specialized-models) <kbd>177</kbd> — Domain experts for code, biology, math, and other narrow but mighty tasks
+  - [Other](domains/models.md#other) <kbd>84</kbd> — Niche checkpoints, merges, and experimental weights worth a download
 - **Infrastructure**
-  - [Inference Server](domains/infrastructure.md#inference-server) <kbd>258</kbd> — Serve models with blazing throughput and low latency under real traffic
-  - [GPU/Hardware](domains/infrastructure.md#gpuhardware) <kbd>105</kbd> — Squeeze every FLOP from your accelerators with kernels, drivers, and scheduling
+  - [Inference Server](domains/infrastructure.md#inference-server) <kbd>260</kbd> — Serve models with blazing throughput and low latency under real traffic
+  - [GPU/Hardware](domains/infrastructure.md#gpuhardware) <kbd>106</kbd> — Squeeze every FLOP from your accelerators with kernels, drivers, and scheduling
   - [Vector DB](domains/infrastructure.md#vector-db) <kbd>27</kbd> — Store and search billions of embeddings in milliseconds for RAG and semantic search
   - [Model Routing](domains/infrastructure.md#model-routing) <kbd>99</kbd> — Send each request to the right model or provider for the best speed-cost-quality mix
-  - [Observability](domains/infrastructure.md#observability) <kbd>121</kbd> — Trace, log, and debug LLM apps so silent failures stop hiding in production
+  - [Observability](domains/infrastructure.md#observability) <kbd>122</kbd> — Trace, log, and debug LLM apps so silent failures stop hiding in production
   - [Cost Optimization](domains/infrastructure.md#cost-optimization) <kbd>36</kbd> — Slash your token and GPU bill with caching, batching, and smart spend controls
-  - [Other](domains/infrastructure.md#other) <kbd>328</kbd> — Gateways, load balancers, and infra glue that keep the lights on
+  - [Other](domains/infrastructure.md#other) <kbd>332</kbd> — Gateways, load balancers, and infra glue that keep the lights on
 - **Multimodal**
-  - [VLM](domains/multimodal.md#vlm) <kbd>156</kbd> — Vision-language models that look at an image and tell you what's really going on
+  - [VLM](domains/multimodal.md#vlm) <kbd>160</kbd> — Vision-language models that look at an image and tell you what's really going on
   - [World Models](domains/multimodal.md#world-models) <kbd>41</kbd> — Systems that learn the physics and dynamics of an environment, then dream the next frame
-  - [Document Understanding](domains/multimodal.md#document-understanding) <kbd>55</kbd> — Turn scanned PDFs, tables, and messy invoices into structured data agents can actually use
-  - [Multimodal Generation](domains/multimodal.md#multimodal-generation) <kbd>214</kbd> — Type a prompt, get images, audio, and video back from a single unified model
+  - [Document Understanding](domains/multimodal.md#document-understanding) <kbd>56</kbd> — Turn scanned PDFs, tables, and messy invoices into structured data agents can actually use
+  - [Multimodal Generation](domains/multimodal.md#multimodal-generation) <kbd>221</kbd> — Type a prompt, get images, audio, and video back from a single unified model
   - [Other](domains/multimodal.md#other) <kbd>45</kbd> — Cross-modal odds and ends: audio-visual fusion, embodied perception, and experiments that don't fit a box yet
 - **Security**
   - [Red Team](domains/security.md#red-team) <kbd>283</kbd> — Autonomous attackers that hunt vulnerabilities and exploit them before the bad guys do
@@ -162,10 +162,10 @@ Bookmark it. The frontier won't wait, and neither does this list.
   - [Other](domains/security.md#other) <kbd>54</kbd> — Supply-chain scanners, threat-intel feeds, and the niche security tooling worth bookmarking
 - **Productivity**
   - [Notes](domains/productivity.md#notes) <kbd>162</kbd> — Second-brain tools that capture, link, and resurface your ideas on demand
-  - [Tasks](domains/productivity.md#tasks) <kbd>61</kbd> — To-do managers that prioritize, break down, and chase your work for you
+  - [Tasks](domains/productivity.md#tasks) <kbd>63</kbd> — To-do managers that prioritize, break down, and chase your work for you
   - [Email/Calendar](domains/productivity.md#emailcalendar) <kbd>28</kbd> — Inbox triage and scheduling agents that clear the noise and book the meeting
-  - [Writing](domains/productivity.md#writing) <kbd>142</kbd> — Drafting, editing, and rewriting copilots that match your voice and tighten your prose
-  - [Personal Assistant](domains/productivity.md#personal-assistant) <kbd>392</kbd> — All-in-one agents that plan your day, run errands, and answer before you ask
+  - [Writing](domains/productivity.md#writing) <kbd>144</kbd> — Drafting, editing, and rewriting copilots that match your voice and tighten your prose
+  - [Personal Assistant](domains/productivity.md#personal-assistant) <kbd>396</kbd> — All-in-one agents that plan your day, run errands, and answer before you ask
   - [Files](domains/productivity.md#files) <kbd>79</kbd> — Auto-organizing, search, and Q&A over the document graveyard on your hard drive
   - [Communication](domains/productivity.md#communication) <kbd>75</kbd> — Meeting note-takers, chat summarizers, and reply drafters that keep teams in sync
   - [Other](domains/productivity.md#other) <kbd>334</kbd> — Habit trackers, clipboard managers, and the small workflow hacks that add up fast
@@ -176,9 +176,9 @@ Bookmark it. The frontier won't wait, and neither does this list.
   - [Analysis/Reporting](domains/finance.md#analysisreporting) <kbd>98</kbd> — LLM pipelines that read filings, earnings calls, and dashboards so you don't have to
   - [Other](domains/finance.md#other) <kbd>6</kbd> — Risk engines, portfolio optimizers, and fintech odd-ones worth a second look
 - **Science**
-  - [Computational Biology](domains/science.md#computational-biology) <kbd>79</kbd> — Genomics pipelines, protein structure predictors, and sequence models decoding life itself
+  - [Computational Biology](domains/science.md#computational-biology) <kbd>81</kbd> — Genomics pipelines, protein structure predictors, and sequence models decoding life itself
   - [Drug Discovery](domains/science.md#drug-discovery) <kbd>17</kbd> — Molecular generators and binding predictors compressing years of wet-lab work into compute
-  - [Physics](domains/science.md#physics) <kbd>14</kbd> — Neural simulators and surrogate models for dynamics that classical solvers choke on
+  - [Physics](domains/science.md#physics) <kbd>15</kbd> — Neural simulators and surrogate models for dynamics that classical solvers choke on
   - [Chemistry](domains/science.md#chemistry) <kbd>9</kbd> — Reaction predictors, retrosynthesis planners, and models that dream up new molecules
   - [Math](domains/science.md#math) <kbd>18</kbd> — Theorem provers, symbolic solvers, and reasoning engines tackling formal proofs
   - [Research Tools](domains/science.md#research-tools) <kbd>149</kbd> — Paper search, literature synthesis, and experiment trackers built for serious science
@@ -193,22 +193,22 @@ Bookmark it. The frontier won't wait, and neither does this list.
 
 ## Browse by Type
 
-- 🚀 [Application](types/application.md) <kbd>2651</kbd> — Full-blown products you can run today, not weekend experiments.
-- 📦 [Library](types/library.md) <kbd>1952</kbd> — Drop-in building blocks that do the hard part so you don't have to.
-- 🏗️ [Framework](types/framework.md) <kbd>788</kbd> — Opinionated foundations that shape how you build entire AI systems.
-- ⌨️ [CLI Tool](types/cli-tool.md) <kbd>994</kbd> — Terminal-first power that fits into pipes, scripts, and CI without a browser tab in sight.
-- 🤖 [AI Agent](types/ai-agent.md) <kbd>1303</kbd> — Autonomous workers that plan, call tools, and chase a goal across many steps.
-- 🧩 [Agent Framework](types/agent-framework.md) <kbd>813</kbd> — The scaffolding for building your own agents: memory, tool calling, planning loops, and multi-agent orchestration.
-- 🔌 [MCP Server](types/mcp-server.md) <kbd>462</kbd> — Plug new powers straight into Claude, Cursor, and any MCP-aware client.
-- 🧷 [Plugin/Extension](types/plugin-extension.md) <kbd>1159</kbd> — Bolt AI onto the tools you already use, from VS Code to your browser.
-- 🎒 [Skill Pack](types/skill-pack.md) <kbd>903</kbd> — Bundled know-how that teaches an agent a new trick on demand.
+- 🚀 [Application](types/application.md) <kbd>2675</kbd> — Full-blown products you can run today, not weekend experiments.
+- 📦 [Library](types/library.md) <kbd>1979</kbd> — Drop-in building blocks that do the hard part so you don't have to.
+- 🏗️ [Framework](types/framework.md) <kbd>792</kbd> — Opinionated foundations that shape how you build entire AI systems.
+- ⌨️ [CLI Tool](types/cli-tool.md) <kbd>999</kbd> — Terminal-first power that fits into pipes, scripts, and CI without a browser tab in sight.
+- 🤖 [AI Agent](types/ai-agent.md) <kbd>1314</kbd> — Autonomous workers that plan, call tools, and chase a goal across many steps.
+- 🧩 [Agent Framework](types/agent-framework.md) <kbd>817</kbd> — The scaffolding for building your own agents: memory, tool calling, planning loops, and multi-agent orchestration.
+- 🔌 [MCP Server](types/mcp-server.md) <kbd>470</kbd> — Plug new powers straight into Claude, Cursor, and any MCP-aware client.
+- 🧷 [Plugin/Extension](types/plugin-extension.md) <kbd>1172</kbd> — Bolt AI onto the tools you already use, from VS Code to your browser.
+- 🎒 [Skill Pack](types/skill-pack.md) <kbd>909</kbd> — Bundled know-how that teaches an agent a new trick on demand.
 - 🗂️ [Awesome List](types/awesome-list.md) <kbd>5</kbd> — Hand-picked maps to a whole subfield, saving you hours of search-engine archaeology.
-- 🎓 [Tutorial/Course](types/tutorial-course.md) <kbd>466</kbd> — Learn by building, with code you can run as you read.
-- 🔬 [Paper Code](types/paper-code.md) <kbd>1399</kbd> — The official implementations behind the research everyone's citing.
-- 📊 [Dataset](types/dataset.md) <kbd>121</kbd> — Ready-to-train data that would've cost you months to collect and clean.
-- 🧠 [Model Weights](types/model-weights.md) <kbd>159</kbd> — Pretrained brains you can download, run locally, and fine-tune on your own terms.
-- 🖥️ [Self-hosted Service](types/self-hosted-service.md) <kbd>843</kbd> — Run it on your own hardware and keep your data in your own walls.
-- ⚡ [Boilerplate/Template](types/boilerplate-template.md) <kbd>154</kbd> — A wired-up starting line so you skip the boring setup and ship on day one.
+- 🎓 [Tutorial/Course](types/tutorial-course.md) <kbd>467</kbd> — Learn by building, with code you can run as you read.
+- 🔬 [Paper Code](types/paper-code.md) <kbd>1406</kbd> — The official implementations behind the research everyone's citing.
+- 📊 [Dataset](types/dataset.md) <kbd>124</kbd> — Ready-to-train data that would've cost you months to collect and clean.
+- 🧠 [Model Weights](types/model-weights.md) <kbd>161</kbd> — Pretrained brains you can download, run locally, and fine-tune on your own terms.
+- 🖥️ [Self-hosted Service](types/self-hosted-service.md) <kbd>846</kbd> — Run it on your own hardware and keep your data in your own walls.
+- ⚡ [Boilerplate/Template](types/boilerplate-template.md) <kbd>155</kbd> — A wired-up starting line so you skip the boring setup and ship on day one.
 
 ## More ways to browse
 
